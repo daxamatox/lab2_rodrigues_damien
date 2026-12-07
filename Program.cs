@@ -6,7 +6,7 @@ namespace lab2_rodrigues_damien
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Bonjour depuis lab2_rodrigues_damien !");
+            Console.WriteLine("Bonjour");
         }
     }
 }
